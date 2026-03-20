@@ -1,0 +1,17 @@
+{
+  "name": "exercicio-node",
+  "version": "1.0.0",
+  "description": "Introducao e exercicios de Node.js",
+  "main": "exercicios.js",
+  "scripts": {
+    "start": "node exercicios.js",
+    "tabuada": "node tabuada.js"
+  },
+  "keywords": [
+    "node",
+    "javascript",
+    "exercicios"
+  ],
+  "author": "",
+  "license": "ISC"
+}
